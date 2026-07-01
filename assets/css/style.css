@@ -1,0 +1,34 @@
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0,0,0,0.5);
+  
+}
+
+.h3{
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.heighlight-card{
+    border: 4px solid black;
+}
+body{
+    background-color: rgb(215, 215, 231);
+}
+.card{
+    background-color: rgb(8, 8, 59);
+    color: white;
+}
+.fa-2x{
+    cursor: pointer;
+}
